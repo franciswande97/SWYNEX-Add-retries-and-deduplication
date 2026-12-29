@@ -1,0 +1,15 @@
+{
+  "run_id": "t03",
+  "timestamp": "2026-12-29T18:50:54.953531+00:00",
+  "input_file": "fixtures\\synthetic\\invalid_constraint.json",
+  "mode": "normal",
+  "max_attempts": 3,
+  "fetched": 3,
+  "dispatched": 0,
+  "duplicates_skipped": 0,
+  "skipped_invalid": 3,
+  "retries_attempted": 0,
+  "failed_after_retries": 0,
+  "webhooks_received": 0,
+  "status": "OK"
+}

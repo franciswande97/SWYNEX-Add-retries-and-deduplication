@@ -1,0 +1,15 @@
+{
+  "run_id": "t01",
+  "timestamp": "2026-12-29T18:50:54.292316+00:00",
+  "input_file": "inputs\\practice-data.csv",
+  "mode": "normal",
+  "max_attempts": 3,
+  "fetched": 24,
+  "dispatched": 24,
+  "duplicates_skipped": 0,
+  "skipped_invalid": 0,
+  "retries_attempted": 0,
+  "failed_after_retries": 0,
+  "webhooks_received": 24,
+  "status": "OK"
+}

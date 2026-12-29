@@ -1,0 +1,15 @@
+{
+  "run_id": "t05",
+  "timestamp": "2026-12-29T18:50:56.393617+00:00",
+  "input_file": "fixtures\\synthetic\\transient_503.json",
+  "mode": "transient_503",
+  "max_attempts": 3,
+  "fetched": 2,
+  "dispatched": 2,
+  "duplicates_skipped": 0,
+  "skipped_invalid": 0,
+  "retries_attempted": 4,
+  "failed_after_retries": 0,
+  "webhooks_received": 2,
+  "status": "OK"
+}

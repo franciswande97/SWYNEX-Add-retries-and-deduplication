@@ -1,0 +1,23 @@
+[
+  {
+    "event_id": "",
+    "lead_id": "LEAD-SYN-0001",
+    "segment": "Small business",
+    "status": "open",
+    "attempt": 1
+  },
+  {
+    "event_id": "EVENT-SYN-0002",
+    "lead_id": "LEAD-SYN-0002",
+    "segment": "Enterprise",
+    "status": "pending",
+    "attempt": 0
+  },
+  {
+    "event_id": "EVENT-SYN-0003",
+    "lead_id": "LEAD-SYN-0003",
+    "segment": "Unknown segment",
+    "status": "closed",
+    "attempt": "abc"
+  }
+]

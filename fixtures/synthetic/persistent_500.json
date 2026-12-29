@@ -1,0 +1,16 @@
+[
+  {
+    "event_id": "EVENT-SYN-5001",
+    "lead_id": "LEAD-SYN-5001",
+    "segment": "Enterprise",
+    "status": "open",
+    "attempt": 1
+  },
+  {
+    "event_id": "EVENT-SYN-5002",
+    "lead_id": "LEAD-SYN-5002",
+    "segment": "Small business",
+    "status": "closed",
+    "attempt": 1
+  }
+]
